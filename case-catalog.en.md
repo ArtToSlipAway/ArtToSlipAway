@@ -1,5 +1,7 @@
 # Digital project catalog · Dmitry Papish / ArtToSlipAway
 
+[Русский](case-catalog.md) | **English** · [← Profile](README.en.md)
+
 I create and develop my own digital products for creative businesses and education. My role covers defining requirements, designing client workflows, managing changes, acceptance and verifying results. I use AI tools for development, code preparation and testing.
 
 This catalog distinguishes working products, public demonstrations and private pilots. Full production code, infrastructure settings, keys and user data are not published.
