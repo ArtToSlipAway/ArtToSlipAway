@@ -1,85 +1,61 @@
-# Дмитрий Папиш
+# Дмитрий Папиш · ArtToSlipAway
 
-### Python Backend · FastAPI · PostgreSQL · AI Automation
+**Веб-продукты, CRM, Telegram-боты, 3D/AR и автоматизация**
 
-Разрабатываю backend-системы, API-интеграции и автоматизацию реальных рабочих процессов.
+Создаю собственные цифровые проекты для бизнеса и творчества: от постановки задачи и проектирования интерфейсов до интеграций, запуска и проверки результата. Использую ИИ-инструменты в разработке и автоматизации, проверяю решения на реальных сценариях.
 
-Основной стек:
+## Что реализовано
 
-`Python` `FastAPI` `PostgreSQL` `SQL` `Docker` `Linux` `systemd`  
-`Git` `GitHub Actions` `REST API` `OAuth 2.0` `SQLite` `aiogram`
+| Направление | Практический результат |
+| --- | --- |
+| Веб-разработка | Сайты, каталог, клиентские и административные интерфейсы |
+| CRM и автоматизация | Запись клиентов, календарь, обработка заявок и управление задачами |
+| Telegram | Боты, Mini Apps, интеграции с календарём и внешними API |
+| 3D и AR | Интерактивные 3D-модели арт-объектов и примерка в интерьере в реальном масштабе |
+| Социальные сети | Контент-планирование, оформление профилей и подготовка материалов |
+| Данные | SQL, Excel, учебные кейсы, проверка данных и бизнес-показателей |
 
-## Проекты
+## Избранные проекты
 
-### ArtToSlipAway — Web Platform
+### ArtToSlipAway — сайт и CRM
 
-Production web-продукт и CRM на FastAPI / PostgreSQL.
+Рабочая платформа для тату-проектов и искусства: портфолио, клиентский кабинет, управление заявками, запись и административная часть. Серверная часть — FastAPI и PostgreSQL, интеграции с Telegram и Google API.
 
-В проекте реализованы:
+- [Сайт](https://arttoslipaway.art)
+- [Технический кейс](https://github.com/ArtToSlipAway/arttoslipaway-web-case-study)
+- [Татубот](https://t.me/ArtToSlipAwayBot)
 
-- FastAPI backend;
-- PostgreSQL;
-- CRM и административная часть;
-- клиентский кабинет;
-- защищённая работа с файлами;
-- REST API;
-- интеграции с Telegram и Google API;
-- Docker / CI;
-- тестирование;
-- Linux / Nginx / systemd / HTTPS;
-- резервное копирование и эксплуатация production-сервисов.
+### 3D-галерея и AR-примерка
 
-**Public case study:**  
-https://github.com/ArtToSlipAway/arttoslipaway-web-case-study
+Визуализация физических арт-объектов по фотографиям. Можно вращать модель, рассматривать детали и примерить объект в интерьере на iPhone. Реализованы масштаб, размещение на поверхности и визуальная подсветка. Детализация отдельных моделей развивается итеративно.
 
-**Production:**  
-https://arttoslipaway.art
+- [Пример AR «Маска»](https://arttoslipaway.art/projects/gizmos-new-06/ar/)
 
-### Clippy Assistant
+### Clippy — персональный ИИ-ассистент
 
-Персональный AI-ассистент на Python / aiogram с интеграциями OpenAI API,
-Google Calendar и Google Tasks.
+Автоматизация рабочих задач, календаря и интеграций. Telegram-интерфейс, обработка команд, работа с OpenAI API и Google Calendar/Tasks, хранение контекста и управление задачами.
 
-Реализованы:
+- [Демонстрационная версия](https://github.com/ArtToSlipAway/clippy-ai-assistant-demo)
 
-- Telegram-интерфейс;
-- OpenAI API и tool calling;
-- Google Calendar / Tasks;
-- OAuth и service-account интеграции;
-- SQLite memory;
-- voice input;
-- HTTP gateway;
-- автоматизация задач и проектов.
+### «Вход в данные» — образовательный проект
 
-Production-репозиторий приватный.
+Сайт с двумя ступенями обучения анализу данных, демонстрационными уроками, учебными кейсами SQL и Excel и переходами на Stepik. Для проекта подготовлены материалы и контент-план.
 
-**Public sanitized demo:**  
-https://github.com/ArtToSlipAway/clippy-ai-assistant-demo
+- [Сайт проекта](https://vhodvdannye.ru)
 
-### Internal Control Center
+### Внутренние инструменты и эксплуатация
 
-Внутренняя web-панель для доступа к служебным инструментам и production-сервисам.
+Административные панели, интеграция сервисов, настройка и поддержка Linux, резервное копирование, HTTPS и защищённый доступ. Реальные рабочие конфигурации и данные не публикуются.
 
-Архитектура доступа:
+## Технологии, применяемые в проектах
 
-- приложение не публикуется напрямую в интернет;
-- backend слушает только локальный/private интерфейс;
-- доступ с Mac, iPhone и iPad идёт через приватный Tailscale tailnet;
-- публичный HTTP/HTTPS ingress для панели отключён;
-- production endpoint, конфигурация и исходный код панели остаются приватными.
 
-Этот кейс показывает практическую настройку private-access инфраструктуры
-для внутренних административных инструментов без публичной экспозиции сервиса.
-
-## Source-code policy
-
-Рабочие production-репозитории, инфраструктурные конфигурации,
-credentials и пользовательские данные являются приватными.
-
-Публичные GitHub-репозитории содержат только специально подготовленные
-portfolio / sanitized материалы.
+Python · FastAPI · PostgreSQL · SQLite · SQL · REST API · aiogram · OpenAI API · Linux · Nginx · Docker · Git · GitHub Actions · glTF/USDZ
 
 ## Контакты
 
-- Website: https://arttoslipaway.art
-- GitHub: https://github.com/ArtToSlipAway
+- [Telegram](https://t.me/arttoslipaway)
+- [ArtToSlipAway](https://arttoslipaway.art)
+- [Вход в данные](https://vhodvdannye.ru)
+
+Публичные репозитории содержат демонстрационные материалы и технические кейсы. Рабочий код, закрытые конфигурации, ключи и данные клиентов остаются приватными.
