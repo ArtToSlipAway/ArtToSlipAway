@@ -17,6 +17,7 @@ This catalog distinguishes working products, public demonstrations and private p
 | Control Center | Private working tool |
 | ym2apple | Public offline example |
 | TableDesk 0.1 | Local pilot |
+| Getting into Data 3 — Analytics in 1C | Closed educational pilot; databases verified on Mac |
 
 ## 1. ArtToSlipAway — web platform and CRM
 
@@ -195,6 +196,25 @@ flowchart LR
     L --> V[Data processing and checks]
     V --> O[Verifiable result]
     T[Synthetic tests] --> L
+```
+
+## 10. Getting into Data 3 — Analytics in 1C
+
+**Purpose:** teach learners to investigate reporting discrepancies, assess data quality and substantiate results using the training version of 1C.
+
+**Implementation:** closed educational pilot: 18 lessons plus an introduction, 34 assessed exercises and five training databases. Practice covers documents, registers, queries and the Data Composition System (DCS), identifying causes of discrepancies and independently checking AI answers. All five databases were restored again on Mac; 150 result rows were compared with reference data. Manual interface and Windows checks remain incomplete; the course has not been published on Stepik.
+
+**Skills:** data analysis and discrepancy diagnosis, checking document movements and registers, 1C queries, configuring DCS reports, test-data validation and critical verification of AI answers. This is an educational project, not a claim of commercial 1C development experience.
+
+```mermaid
+flowchart LR
+    C[Educational case] --> B[Training 1C database]
+    B --> D[Documents and registers]
+    D --> Q[Queries and DCS]
+    Q --> R[Report result]
+    R --> V[Reference comparison]
+    A[AI hypothesis] --> V
+    V --> F[Evidence-based conclusion]
 ```
 
 ---

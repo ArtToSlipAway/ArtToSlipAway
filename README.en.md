@@ -2,11 +2,11 @@
 
 [Русский](https://github.com/ArtToSlipAway/ArtToSlipAway/blob/main/README.md) | **English**
 
-**Web products, CRM, Telegram bots, 3D/AR and automation**
+**Web products, CRM, Telegram bots, AI assistants, 3D/AR, educational 1C analytics and data analysis**
 
 I build and develop my own digital products: designing user flows and interfaces, integrating services, launching solutions and validating results. I use AI-assisted tools in development and testing.
 
-## [Nine digital project case studies — purpose, implementation, skills and diagrams](https://github.com/ArtToSlipAway/ArtToSlipAway/blob/main/case-catalog.en.md)
+## [Ten digital project case studies — purpose, implementation, skills and diagrams](https://github.com/ArtToSlipAway/ArtToSlipAway/blob/main/case-catalog.en.md)
 
 | Project | What has been implemented | Status |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ I build and develop my own digital products: designing user flows and interfaces
 | Control Center | Private administration and operations dashboard | Working internal tool |
 | [ym2apple](https://github.com/ArtToSlipAway/ym2apple) | Normalisation and matching of music catalogue metadata | Public offline example |
 | TableDesk 0.1 | Local processing of tabular exports and synthetic tests | Pilot |
+| [Getting into Data 3 — Analytics in 1C](https://github.com/ArtToSlipAway/ArtToSlipAway/blob/main/case-catalog.en.md#10-getting-into-data-3--analytics-in-1c) | 18 lessons plus an introduction, 34 assessed exercises, five training databases | Closed educational pilot; databases verified on Mac |
 
 ## Technical case studies and technologies
 
@@ -28,7 +29,7 @@ I build and develop my own digital products: designing user flows and interfaces
 
 Python · FastAPI · PostgreSQL · SQLite · SQL · REST API · aiogram · OpenAI API · Linux · Nginx · Docker · Git · GitHub Actions · glTF/USDZ
 
-My professional experience also includes 3.5 years of 1C support, document workflow and electronic document exchange. This is a separate professional area, not a technology used in the projects above.
+My professional experience also includes 3.5 years of 1C support, document workflow and electronic document exchange. This experience is distinct from the new independent educational pilot; it is not a claim of commercial 1C development experience.
 
 ## Contact
 
